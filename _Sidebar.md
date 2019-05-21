@@ -1,1 +1,2 @@
-A custom sidebar
+A custom sidebar.  
+What is it even?
