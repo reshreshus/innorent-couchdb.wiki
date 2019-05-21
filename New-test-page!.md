@@ -1,1 +1,1 @@
-![CouchDb logo](https://www.google.com/imgres?imgurl=http%3A%2F%2Fcouchdb.apache.org%2Fimage%2Fcouch%402x.png&imgrefurl=http%3A%2F%2Fcouchdb.apache.org%2F&docid=yewIzZSmULcEMM&tbnid=9S0VNPFKWydLdM%3A&vet=10ahUKEwjI6sv8lKziAhWHlosKHfilBFUQMwhrKAAwAA..i&w=640&h=720&safe=active&bih=722&biw=1536&q=couchdb&ved=0ahUKEwjI6sv8lKziAhWHlosKHfilBFUQMwhrKAAwAA&iact=mrc&uact=8)
+![CouchDb logo](http://couchdb.apache.org/image/couch@2x.png)
